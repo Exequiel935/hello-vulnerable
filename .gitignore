@@ -1,0 +1,4 @@
+libs/
+__pycache__/
+dependency-check-report.*
+zap-report.html
